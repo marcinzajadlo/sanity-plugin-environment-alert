@@ -61,9 +61,10 @@ When the active workspace's dataset matches a rule, a banner like `This is stagi
 
 ## Peer dependencies
 
-- `sanity` >= 3
-- `@sanity/ui` >= 2
-- `react` >= 18
+- `sanity` v6 (6.27.0 or later) or v7
+- `react` and `react-dom` >= 19.2.2
+
+Node.js 22.12 or later.
 
 ## License
 

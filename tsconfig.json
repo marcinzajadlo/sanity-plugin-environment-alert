@@ -3,7 +3,7 @@
     "target": "esnext",
     "module": "preserve",
     "moduleResolution": "Bundler",
-    "jsx": "preserve",
+    "jsx": "react-jsx",
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
